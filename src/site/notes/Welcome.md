@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/welcome/","tags":["gardenEntry"],"created":"2026-03-19T15:07:40.676+10:30","updated":"2026-11-21T22:43:01.547+10:30","dg-note-properties":{"Updated":false}}
+{"dg-publish":true,"permalink":"/welcome/","tags":["gardenEntry"],"created":"2026-03-19T15:07:40.676+10:30","updated":"2026-11-29T11:40:46.301+10:30","dg-note-properties":{"Updated":false}}
 ---
 
 ![Pasted image 20260503221714.png](/img/user/Images/Pasted%20image%2020260503221714.png)
@@ -49,8 +49,8 @@ Here you can find basic information about [[The Mundane Plane/The Realm\|The Rea
 | [[Unit 086/Sessions/5\|5]]         | 288th AOA | 2                        |          |           |     |
 | [[Unit 086/Sessions/4\|4]]         | 288th AOA | 2                        |          |           |     |
 | [[Unit 086/Sessions/3\|3]]         | 288th AOA | 2                        |          |           |     |
-| [[Unit 086/Sessions/2\|2]]         | 288th AOA | 1 -> 2                   |          |           |     |
-| [[Unit 086/Sessions/1\|1]]         | 288th AOA | 1                        | 21       | 288th AOA |     |
+| [[Unit 086/Sessions/2\|2]]         | 288th AOA | 1 -> 2                   | 22       | 288th AOA |     |
+| [[Unit 086/Sessions/1\|1]]         | 288th AOA | 1                        | [[Unit 086/Sessions/21\|21]]   | 288th AOA | 6   |
 | [[Unit 086/Sessions/0\|0]]         | N/A       | 0                        |          |           |     |
 # One-shot Overview 
 
