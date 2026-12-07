@@ -6,5 +6,5 @@
 
 [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/Noble Houses/House Garalas/House Garalas\|House Garalas]]
 Age: 25
-Firstborn, [[Unit 086/Character Dossier/Characters Met/Captain Bernard\|Captain Bernard]] of [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/The Imperial Military/The Imperial Military\|The Imperial Military]] 
+Firstborn, [[Campaigns/Unit 086/Character Dossier/Characters Met/Captain Bernard\|Captain Bernard]] of [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/The Imperial Military/The Imperial Military\|The Imperial Military]] 
 

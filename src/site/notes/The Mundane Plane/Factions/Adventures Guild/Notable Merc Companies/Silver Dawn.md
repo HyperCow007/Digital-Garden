@@ -4,7 +4,7 @@
 
 
 Based: [[The Mundane Plane/Continent - Vaeloris/Vaeloris/The Gilded Heart/Glintwater Basin/Glintwater Basin\|Glintwater Basin]], [[The Mundane Plane/Continent - Vaeloris/Vaeloris/The Gilded Heart/The Gilded Heart\|The Gilded Heart]] 
-Leader: [[Unit 086/Character Dossier/Characters Met/Chor\|Chor]] 
+Leader: [[Campaigns/Unit 086/Character Dossier/Characters Met/Chor\|Chor]] 
 ![Pasted image 20260908160750.png\|396](/img/user/Images/Pasted%20image%2020260908160750.png)
 
 Know for: 

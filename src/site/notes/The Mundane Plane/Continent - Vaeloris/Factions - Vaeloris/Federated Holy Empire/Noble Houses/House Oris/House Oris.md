@@ -24,7 +24,7 @@ The firstborn son, the most traditional of the brother. He followed in their fat
 Age: 22
 A little less conventional than Aldric. More methodical and a high interest in magic. Currently attending the [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Organisations/Veylcrest Academy\|Veylcrest Academy]], and is the acting president of the student body council. 
 
-Lady [[Unit 086/Character Dossier/Characters Met/Rysa Oris\|Rysa Oris]]
+Lady [[Campaigns/Unit 086/Character Dossier/Characters Met/Rysa Oris\|Rysa Oris]]
 Age: 20
 The only daughter and youngest child. 
 

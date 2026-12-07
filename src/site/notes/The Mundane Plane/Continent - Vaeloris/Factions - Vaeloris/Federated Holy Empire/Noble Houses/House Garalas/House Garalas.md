@@ -14,7 +14,7 @@ Age: 53
 
 [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/Noble Houses/House Garalas/Garalas Family/Sir Bernard Garalas\|Sir Bernard Garalas]]
 Age: 25
-Firstborn, [[Unit 086/Character Dossier/Characters Met/Captain Bernard\|Captain Bernard]] of [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/The Imperial Military/The Imperial Military\|The Imperial Military]] 
+Firstborn, [[Campaigns/Unit 086/Character Dossier/Characters Met/Captain Bernard\|Captain Bernard]] of [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/The Imperial Military/The Imperial Military\|The Imperial Military]] 
 
 [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/Noble Houses/House Garalas/Garalas Family/Sir Arwin Garalas\|Sir Arwin Garalas]] 
 Age: 24
