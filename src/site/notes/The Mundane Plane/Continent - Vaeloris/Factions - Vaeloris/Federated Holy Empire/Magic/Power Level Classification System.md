@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/the-mundane-plane/continent-vaeloris/factions-vaeloris/federated-holy-empire/magic/power-level-classification-system/","created":"2026-08-06T12:06:42.564+09:30","updated":"2026-10-02T15:07:04.466+09:30","dg-note-properties":{"Updated":null}}
+{"dg-publish":true,"permalink":"/the-mundane-plane/continent-vaeloris/factions-vaeloris/federated-holy-empire/magic/power-level-classification-system/","created":"2026-08-06T12:06:42.564+09:30","updated":"2026-12-20T12:48:02.518+10:30","dg-note-properties":{"Updated":null}}
 ---
 
 
@@ -44,8 +44,8 @@ Casters/Martials
 - Considered as some of the strongest on the plane. 
 
 ### Know Emperor Class
-- [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/Noble Houses/The Royal Family/The Kayzar Dynasty/Prince Cassian\|Prince Cassian]]
-- [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/Noble Houses/The Royal Family/The Kayzar Dynasty/Prince Kael\|Prince Kael]]
+- [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/Noble Houses/The Royal Family/The Pendragon Dynasty/Prince Mordred\|Prince Mordred]]
+- [[The Mundane Plane/Continent - Vaeloris/Factions - Vaeloris/Federated Holy Empire/Noble Houses/The Royal Family/The Pendragon Dynasty/Prince Kael\|Prince Kael]]
 
 ## God 
 Casters/Martials
